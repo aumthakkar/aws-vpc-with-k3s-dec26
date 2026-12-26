@@ -14,8 +14,6 @@ variable "private_subnet_count" {}
 variable "manual_public_subnet_cidr" {}
 variable "manual_private_subnet_cidr" {}
 
-variable "ssh_to_port" {}
-variable "ssh_from_port" {}
 variable "ssh_access_ips" {}
 
 # DB variables

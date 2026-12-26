@@ -18,8 +18,8 @@ locals {
       }
       ingress = {
         ssh = {
-          from_port   = var.ssh_from_port
-          to_port     = var.ssh_to_port
+          from_port   = 22
+          to_port     = 22
           cidr_blocks = [var.ssh_access_ips]
           protocol    = "tcp"
         }
