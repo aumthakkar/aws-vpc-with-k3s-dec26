@@ -35,6 +35,12 @@ locals {
           cidr_blocks = ["0.0.0.0/0"]
           protocol    = "tcp"
         }
+        k3s_api = {
+          from_port   = 6443
+          to_port     = 6443
+          cidr_blocks = var.ssh_access_ips
+          protocol    = "tcp"
+        }
       }
     }
     rds = {
