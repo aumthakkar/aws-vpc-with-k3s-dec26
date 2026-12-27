@@ -99,6 +99,8 @@ resource "aws_eip" "my_nat_gateway_eip" {
 resource "aws_nat_gateway" "my_nat_gateway" {
   allocation_id = aws_eip.my_nat_gateway_eip.id
 
+  subnet_id = aws_subnet.my_public_subnets[0].id
+
   tags = {
     Name = "${var.name_prefix}-nat-gateway"
   }
